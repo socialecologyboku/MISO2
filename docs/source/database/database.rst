@@ -3,7 +3,7 @@ MISO2 Database
 
 The **MISO2 database** is the global, country-level application of the MISO2 model.
 It covers 23 raw materials, 20 of which are stock-building materials, and 13 detailed
-end-uses for 177 countries from 1900 to 2016.
+end-uses for 177 countries from 1900 to present.
 
 The current release is published on Zenodo as the **MAT_STOCKS database version 1.0**:
 
@@ -22,7 +22,7 @@ The current release is published on Zenodo as the **MAT_STOCKS database version 
 - Material stocks and flows by four main material groupings: biomass, non-metallic minerals, metals, as well as fossil-fuel derived materials
 - Flows: Gross Additions to Stocks and End-of-Life/Waste potentials
 - All 177 countries
-- 1900 to 2016
+- 1900 to present
 
 Figure 1 shows material stocks by end uses and materials, and Figure 2 shows material stocks per capita around the world `(Wiedenhofer et al. 2024) <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575>`_.
 

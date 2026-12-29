@@ -6,7 +6,7 @@ country-level material cycles and the dynamics of material stock accumulation an
 releases. Material cycles are represented via 14 processes, covering extraction,
 processing, trade, construction, the use phase, as well as waste collection and
 recycling. The derived database traces 23 raw materials through 14 supply chain stages
-for 177 countries from 1900 to the present model period.
+for 177 countries from 1900 to present.
 
 Why stocks matter
 -----------------

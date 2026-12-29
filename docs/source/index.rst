@@ -28,9 +28,9 @@ material cycles and the dynamics of material stock accumulation and waste releas
 Material cycles are represented via 14 processes, covering extraction, processing,
 trade, construction, the use phase, as well as waste collection and recycling. The
 derived database traces 23 raw materials through 14 supply chain stages for 177
-countries from 1900 to the present model period. It is fully consistent with
-economy-wide material flow accounting and peer-reviewed in the open-access
-*Journal of Industrial Ecology* `(Wiedenhofer et al. 2024) <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575>`_.
+countries from 1900 to present. It is fully consistent with economy-wide material
+flow accounting and peer-reviewed in the open-access *Journal of Industrial Ecology*
+`(Wiedenhofer et al. 2024) <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575>`_.
 
 .. raw:: html
 
@@ -54,7 +54,7 @@ Coverage at a glance
      <div class="stat-card"><div class="stat-value">23</div><div class="stat-label">raw materials</div></div>
      <div class="stat-card"><div class="stat-value">20</div><div class="stat-label">stock-building materials</div></div>
      <div class="stat-card"><div class="stat-value">177</div><div class="stat-label">countries</div></div>
-     <div class="stat-card"><div class="stat-value">1900&ndash;2016</div><div class="stat-label">time period (spin-up from 1820)</div></div>
+     <div class="stat-card"><div class="stat-value">1900&ndash;present</div><div class="stat-label">time period (spin-up from 1820)</div></div>
    </div>
 
 * Economy-wide system boundaries consistent with material flow accounting standards
