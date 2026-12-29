@@ -39,5 +39,9 @@ Figure 1 shows material stocks by end uses and materials, and Figure 2 shows mat
 If you are interested in more detailed results or specific model outputs not contained
 in the database, please contact Dominik Wiedenhofer (dominik.wiedenhofer@boku.ac.at).
 
-If you use the database in your research, please cite the paper as described on the
-:ref:`homepage <top>`.
+If you use the MAT_STOCKS database in your research, please cite:
+
+Wiedenhofer, D., Streeck, J., Wieland, H., Grammer, B., Baumgart, A., Plank, B., Helbig,
+C., Pauliuk, S., Haberl, H., & Krausmann, F. (2024). From extraction to end-uses and waste
+management: Modeling economy-wide material cycles and stock dynamics around the world.
+*Journal of Industrial Ecology*, 1-17. `[DOI: 10.1111/jiec.13575] <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575>`_
