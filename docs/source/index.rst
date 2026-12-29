@@ -23,12 +23,14 @@ MISO2: Material Inputs, Stocks, and Outputs
 How much material is stored in buildings, infrastructure and machinery in every country
 of the world, and when will it become future waste and secondary resources?
 
-**MISO2** (Material Inputs, Stocks, and Outputs) is a dynamic, inflow-driven global
-material stock-flow model that follows 14 supply chain stages, from raw material
-extraction and processing to stock-building, end-of-life flows and waste management,
-fully consistent with the system boundaries and definitions of economy-wide material
-flow accounting. It underpins the open **MISO2 database** and is peer-reviewed in the
-open-access *Journal of Industrial Ecology* `(Wiedenhofer et al. 2024) <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575>`_.
+**MISO2** (Material Inputs, Stocks, and Outputs) is a biophysical model of country-level
+material cycles and the dynamics of material stock accumulation and waste releases.
+Material cycles are represented via 14 processes, covering extraction, processing,
+trade, construction, the use phase, as well as waste collection and recycling. The
+derived database traces 23 raw materials through 14 supply chain stages for 177
+countries from 1900 to the present model period. It is fully consistent with
+economy-wide material flow accounting and peer-reviewed in the open-access
+*Journal of Industrial Ecology* `(Wiedenhofer et al. 2024) <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575>`_.
 
 .. raw:: html
 
