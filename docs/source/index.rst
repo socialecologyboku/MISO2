@@ -40,9 +40,9 @@ countries from 1900 to present. It is fully consistent with economy-wide materia
 flow accounting and peer-reviewed in the open-access *Journal of Industrial Ecology*
 `(Wiedenhofer et al. 2024) <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575>`_.
 
-.. image:: figures/Fig_2.svg
+.. image:: figures/Fig_3.svg
    :width: 100%
-   :alt: Figure 1: End-use sources
+   :alt: Figure 1: Global material stocks by end use and material
 
 Coverage at a glance
 --------------------
