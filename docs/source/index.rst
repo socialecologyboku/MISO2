@@ -27,7 +27,7 @@ of the world, and when will it become future waste and secondary resources?
 material stock-flow model that follows 14 supply chain stages, from raw material
 extraction and processing to stock-building, end-of-life flows and waste management,
 fully consistent with the system boundaries and definitions of economy-wide material
-flow accounting. It underpins the open **MAT_STOCKS** database and is peer-reviewed in the
+flow accounting. It underpins the open **MISO2 database** and is peer-reviewed in the
 open-access *Journal of Industrial Ecology* `(Wiedenhofer et al. 2024) <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575>`_.
 
 .. raw:: html
@@ -36,7 +36,7 @@ open-access *Journal of Industrial Ecology* `(Wiedenhofer et al. 2024) <https://
      <a class="btn btn-primary" href="https://zenodo.org/records/12794253">Download the data (Zenodo)</a>
      <a class="btn" href="https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575">Read the paper</a>
      <a class="btn" href="setup/setup.html">Run the model</a>
-     <a class="btn" href="database/database.html">Explore the database</a>
+     <a class="btn" href="database/database.html">Explore the MISO2 database</a>
    </div>
 
 .. image:: figures/Fig_2.svg
@@ -70,9 +70,9 @@ What you can do with MISO2
 Access the data
 ---------------
 
-The global, country-level application of MISO2 is published as the **MAT_STOCKS database
-version 1.0** on `Zenodo <https://zenodo.org/records/12794253>`_. The model source code,
-setup guides and API reference are documented in this repository.
+The country-level application of the MISO2 model is published as the
+**MAT_STOCKS database version 1.0** on `Zenodo <https://zenodo.org/records/12794253>`_.
+The model source code, setup guides and API reference are documented in this repository.
 
 Collaborate with us
 --------------------
@@ -85,7 +85,7 @@ collaborations, please contact dominik.wiedenhofer@boku.ac.at.
 How to cite
 -----------
 
-If you use MISO2 or the MAT_STOCKS database in your research, please cite:
+If you use MISO2 or the MISO2 database in your research, please cite:
 
 Wiedenhofer, D., Streeck, J., Wieland, H., Grammer, B., Baumgart, A., Plank, B., Helbig,
 C., Pauliuk, S., Haberl, H., & Krausmann, F. (2024). From extraction to end-uses and waste
@@ -133,7 +133,7 @@ Site navigation
    :maxdepth: 2
    :caption: For data users
 
-   MAT_STOCKS Database <database/database>
+   MISO2 Database <database/database>
    About MISO2 <background/about>
 
 .. toctree::
