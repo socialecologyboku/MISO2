@@ -4,7 +4,7 @@ MISO2: Material Inputs, Stocks, and Outputs
 .. raw:: html
 
    <style>
-     .hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 8px 0; }
+     .hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 20px 0; }
      .btn { display: inline-block; padding: 10px 20px; border-radius: 6px;
             background-color: #f0f0f0; color: #333 !important;
             text-decoration: none !important; font-weight: 600;
@@ -23,25 +23,26 @@ MISO2: Material Inputs, Stocks, and Outputs
 How much material is stored in buildings, infrastructure and machinery in every country
 of the world, and when will it become future waste and secondary resources?
 
-**MISO2** (Material Inputs, Stocks, and Outputs) is a dynamic, inflow-driven global
-material stock-flow model that follows 14 supply chain stages, from raw material
-extraction and processing to stock-building, end-of-life flows and waste management,
-fully consistent with the system boundaries and definitions of economy-wide material
-flow accounting. It underpins the open **MISO2 database** and is peer-reviewed in the
-open-access *Journal of Industrial Ecology* `(Wiedenhofer et al. 2024) <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575>`_.
-
 .. raw:: html
 
    <div class="hero-buttons">
      <a class="btn btn-primary" href="https://zenodo.org/records/12794253">Download the data (Zenodo)</a>
      <a class="btn" href="https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575">Read the paper</a>
-     <a class="btn" href="setup/setup.html">Run the model</a>
      <a class="btn" href="database/database.html">Explore the MISO2 database</a>
    </div>
 
-.. image:: figures/Fig_2.svg
+**MISO2** (Material Inputs, Stocks, and Outputs) is a biophysical model of country-level
+material cycles and the dynamics of material stock accumulation and waste releases.
+Material cycles are represented via 14 processes, covering extraction, processing,
+trade, construction, the use phase, as well as waste collection and recycling. The
+derived database traces 23 raw materials through 14 supply chain stages for 177
+countries from 1900 to present. It is fully consistent with economy-wide material
+flow accounting and peer-reviewed in the open-access *Journal of Industrial Ecology*
+`(Wiedenhofer et al. 2024) <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13575>`_.
+
+.. image:: figures/Fig_3.svg
    :width: 100%
-   :alt: Global material stocks by country (Wiedenhofer et al. 2024)
+   :alt: Figure 1: Global material stocks by end use and material
 
 Coverage at a glance
 --------------------
@@ -52,7 +53,7 @@ Coverage at a glance
      <div class="stat-card"><div class="stat-value">23</div><div class="stat-label">raw materials</div></div>
      <div class="stat-card"><div class="stat-value">20</div><div class="stat-label">stock-building materials</div></div>
      <div class="stat-card"><div class="stat-value">177</div><div class="stat-label">countries</div></div>
-     <div class="stat-card"><div class="stat-value">1900&ndash;2016</div><div class="stat-label">time period (spin-up from 1820)</div></div>
+     <div class="stat-card"><div class="stat-value">1900&ndash;present</div><div class="stat-label">time period (spin-up from 1820)</div></div>
    </div>
 
 * Economy-wide system boundaries consistent with material flow accounting standards
@@ -66,6 +67,10 @@ What you can do with MISO2
 * Quantify in-use stocks and their future end-of-life flows as secondary resource potentials
 * Assess circular-economy strategies, material efficiency and demand-side mitigation options
 * Link material stocks and flows to carbon emissions and climate transition pathways
+
+Researchers who want to go deeper can `run the MISO2 model
+themselves <setup/setup.html>`_; the setup guides and example notebooks in the technical
+documentation walk through configuration, execution and working with the results.
 
 Access the data
 ---------------

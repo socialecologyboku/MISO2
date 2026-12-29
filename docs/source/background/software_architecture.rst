@@ -1,5 +1,8 @@
-Software Architecture
+Software architecture
 =====================
+
+This page describes how the MISO2 software is organized, for users who want to
+understand or extend the model code.
 
 This repository contains the majority of the MISO2 components, most importantly the core functionality necessary to recreate
 our results. Some components and functionality were omitted from publication, since it was not deemed relevant or well
@@ -55,4 +58,4 @@ for detailed documentation of the functionality.
 The activity diagram illustrates the workflow of the MISO2 model, starting from user input and uncertainty
 assessment to automated input creation, model configuration, and execution. It includes validation steps,
 Monte Carlo simulations, output generation, and mass balance checks, ensuring the integrity and accuracy of the
-model’s results.
+model's results.
