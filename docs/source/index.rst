@@ -126,12 +126,20 @@ granting authorities.
 .. image:: figures/BOKU_Hauptlogo_RGB.png
    :width: 35%
 
-.. toctree::
-   :maxdepth: 1
-   :hidden:
+Site navigation
+---------------
 
-   background/about
-   setup/setup
-   usage/usage
-   database/database
-   modules/API_reference
+.. toctree::
+   :maxdepth: 2
+   :caption: For data users
+
+   MISO2 Database <database/database>
+   About MISO2 <background/about>
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Technical documentation
+
+   Setup <setup/setup>
+   Example notebooks <usage/usage>
+   API Reference <modules/API_reference>
