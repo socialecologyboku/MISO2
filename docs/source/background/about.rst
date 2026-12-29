@@ -1,11 +1,12 @@
 About MISO2
 ===========
 
-**MISO2** (Material Inputs, Stocks, and Outputs) is a dynamic, inflow-driven material
-stock-flow model of the global socio-economic metabolism. It traces 23 raw materials
-through 14 supply chain stages, from extraction and processing through manufacturing
-and use, to in-use stocks, end-of-life flows and waste management, for 177 countries
-from 1900 to the present model period.
+**MISO2** (Material Inputs, Stocks, and Outputs, version 2) is a biophysical model of
+country-level material cycles and the dynamics of material stock accumulation and waste
+releases. Material cycles are represented via 13 processes, covering extraction,
+processing, trade, construction, the use phase, as well as waste collection and
+recycling. The derived database traces 23 raw materials through 14 supply chain stages
+for 177 countries from 1900 to the present model period.
 
 Why stocks matter
 -----------------
