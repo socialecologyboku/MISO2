@@ -43,7 +43,7 @@ economy-wide material flow accounting and peer-reviewed in the open-access
 
 .. image:: figures/Fig_2.svg
    :width: 100%
-   :alt: Global material stocks by country (Wiedenhofer et al. 2024)
+   :alt: Figure 1: End-use sources
 
 Coverage at a glance
 --------------------
